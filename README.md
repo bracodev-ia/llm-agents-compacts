@@ -8,12 +8,12 @@ A collection of specialized **Ollama** profiles (`bracodev/agents-compact`) engi
 
 ## Profile Comparison Matrix
 
-| Tag | Base Model     | Context (`num_ctx`) | Output (`num_predict`) |  Real RAM (`q8_0`)  | Ideal Scenario (`title` / `summary` / `compaction`)                               |                         Docs                         |
-| :------------------------------ | :------------- | :-----------------: | :--------------------: | :-----------------: | :-------------------------------------------------------------------------------- | :--------------------------------------------------: |
-| **`helium` (`#2`)**          | `qwen2.5:1.5b` |       `8192`        |         `256`          |  **~1.8 – 2.2 GB**  | **`title`** & ultra-short summaries (< 1 sec). Ideal for low-RAM laptops or VPS.  |  [EN](helium/README.md) · [ES](helium/README.es.md)  |
-| **`neon` (`#10`)**           | `qwen2.5:3b`   |       `16384`       |         `1024`         |  **~3.5 – 4.2 GB**  | **`title` + `summary`** & light compaction for short/medium coding sessions.      |    [EN](neon/README.md) · [ES](neon/README.es.md)    |
-| **`argon` (`#18`)**          | `qwen3.5:4b`   |       `32768`       |         `1536`         |  **~6.5 – 7.5 GB**  | **`summary` + standard `compaction`** for long sessions with high code retention. |   [EN](argon/README.md) · [ES](argon/README.es.md)   |
-| **`krypton` (`#36`)**        | `gemma4:12b`   |       `32768`       |         `2048`         | **~12.0 – 14.5 GB** | **Deep `compaction`** for complex multi-file histories under a 16 GB RAM ceiling. | [EN](krypton/README.md) · [ES](krypton/README.es.md) |
+| Tag                                        | Context (`num_ctx`) | Output (`num_predict`) |  Real RAM (`q8_0`)  | Ideal Scenario (`title` / `summary` / `compaction`)                               |
+| :----------------------------------------- | :-----------------: | :--------------------: | :-----------------: | :-------------------------------------------------------------------------------- |
+| [**`helium` (`#2`)**](helium/README.md)    |       `8192`        |         `256`          |  **~1.8 – 2.2 GB**  | **`title`** & ultra-short summaries (< 1 sec). Ideal for low-RAM laptops or VPS.  |
+| [**`neon` (`#10`)**](neon/README.md)       |       `16384`       |         `1024`         |  **~3.5 – 4.2 GB**  | **`title` + `summary`** & light compaction for short/medium coding sessions.      |
+| [**`argon` (`#18`)**](argon/README.md)     |       `32768`       |         `1536`         |  **~6.5 – 7.5 GB**  | **`summary` + standard `compaction`** for long sessions with high code retention. |
+| [**`krypton` (`#36`)**](krypton/README.md) |       `32768`       |         `2048`         | **~12.0 – 14.5 GB** | **Deep `compaction`** for complex multi-file histories under a 16 GB RAM ceiling. |
 
 > **Requirement:** All profiles require **Ollama `>= 0.34.0`**.
 
@@ -51,7 +51,7 @@ Pair **Helium** for sub-second session titles with **Argon** (or **Krypton**) fo
 
 ```jsonc
 {
-  "$schema": "https://opencode.ai/config.json",
+  "$schema": "[https://opencode.ai/config.json](https://opencode.ai/config.json)",
   "agents": {
     "title": {
       "model": "ollama/bracodev/agents-compact:helium"

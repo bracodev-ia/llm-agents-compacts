@@ -1,0 +1,9 @@
+Ollama Modelfiles Collection
+Copyright 2026-2027 Brayan Rincón (bracodev)
+
+This repository contains custom Ollama Modelfile configurations and system prompts.
+
+Base Model Attribution:
+- compactor:qwen3.5-4b-16k-v1 is derived from Qwen3.5-4B.
+  Copyright 2025-2026 Alibaba Cloud / Qwen Team.
+  Licensed under the Apache License, Version 2.0.
